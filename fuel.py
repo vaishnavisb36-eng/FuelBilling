@@ -15,6 +15,7 @@ else:
     print("Fuel Type:",fuel)
     print("Quantity:",quantity)
     print("Total price:",total)
+    print("Hello:")
 
 
 total=quantity*price
